@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechTreasure Blog | Posts</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 32px;
+      background-color: #090a10;
+      color: #e2e8f0;
+      font-family: "Courier New", Courier, monospace;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    nav {
+      display: flex;
+      gap: 20px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      background-color: #11131f;
+      border: 1px solid #00f3ff;
+      border-radius: 6px;
+    }
+    nav a {
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-shadow: 0 0 8px currentColor;
+    }
+    h1 {
+      color: #00f3ff;
+      text-shadow: 0 0 10px rgba(0, 243, 255, 0.7);
+    }
+    article {
+      background-color: #11131f;
+      border-left: 4px solid #ff007f;
+      box-shadow: 0 0 14px rgba(255, 0, 127, 0.2);
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 4px;
+    }
+    article h2 {
+      color: #39ff14;
+      margin-top: 0;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="home.html" style="color: #00f3ff;">[ HOME ]</a>
+      <a href="blog.html" style="color: #ff007f;">[ BLOG ]</a>
+    </nav>
+
+    <h1>Latest Tech Logs</h1>
+
+    <article>
+      <h2>01. Why Git Branching Saves Group Projects</h2>
+      <p class="meta">Posted by Adan Alem | Category: DevOps</p>
+      <p>Isolating new features like navigation bars on dedicated branches prevents broken code from hitting production while teammates collaborate in parallel.</p>
+    </article>
+
+    <article>
+      <h2>02. Inside Modern Edge AI Chips</h2>
+      <p class="meta">Posted by Co-Author | Category: Hardware</p>
+      <p>Neural processing units are bringing real-time inference directly onto local devices without cloud latency.</p>
+    </article>
+  </div>
+</body>
+</html>
